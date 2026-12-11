@@ -1,0 +1,55 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Electric-blue arrow shaft shooting up-right -->
+    <path
+        android:pathData="M 63.5,55.5 L 74.5,44.5"
+        android:strokeLineCap="round"
+        android:strokeWidth="6.0">
+        <aapt:attr name="android:strokeColor">
+            <gradient
+                android:endX="76"
+                android:endY="43"
+                android:startX="63"
+                android:startY="56"
+                android:type="linear">
+                <item android:color="#0066FF" android:offset="0.0" />
+                <item android:color="#1685FF" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Electric-blue arrowhead -->
+    <path
+        android:fillColor="#1685FF"
+        android:pathData="M 67.5,41.5 L 79.5,39.5 L 77.5,51.5 Z"
+        android:strokeColor="#1685FF"
+        android:strokeLineJoin="round"
+        android:strokeWidth="1.5" />
+
+    <!-- Main white C-loop stopping earlier at top-right for clear gap -->
+    <path
+        android:pathData="M 54.4,38.1 A 17.5,17.5 0 1,0 59.0,67.5 C 61.5,69.5 64.2,70.2 67.0,70.0"
+        android:strokeColor="#F8FAFC"
+        android:strokeLineCap="round"
+        android:strokeWidth="6.4" />
+
+    <!-- Right-side inward white curve joining into the blue arrow -->
+    <path
+        android:pathData="M 60.0,67.5 C 58.8,61.5 60.5,57.5 64.5,54.5"
+        android:strokeColor="#F8FAFC"
+        android:strokeLineCap="round"
+        android:strokeWidth="6.0" />
+
+    <!-- Crisp white checkmark inside with clean black gap on both sides -->
+    <path
+        android:pathData="M 40.5,53.5 L 46.5,59.5 L 59.5,46.5"
+        android:strokeColor="#F8FAFC"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:strokeWidth="5.8" />
+</vector>

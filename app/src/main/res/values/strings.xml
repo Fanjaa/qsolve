@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">QSolve</string>
+    <string name="accessibility_service_label">QSolve Screen Reader</string>
+    <string name="accessibility_service_description">Membaca soal kuis dan memilih opsi jawaban secara otomatis hanya pada aplikasi target yang Anda pilih.</string>
+    <string name="overlay_notification_channel">QSolve Overlay Service</string>
+    <string name="overlay_notification_title">QSolve Aktif</string>
+    <string name="overlay_notification_text">Asisten kuis melayang siap digunakan.</string>
+</resources>
